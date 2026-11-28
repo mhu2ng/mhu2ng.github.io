@@ -11,7 +11,7 @@ I am currently a first-year Ph.D. student in Mathematics at Fudan University-SIM
 
 Before that, I received my B.Eng. in Naval Architecture and Ocean Engineering and my B.S. in Mathematics from Shanghai Jiao Tong University.
 
-My research interests lie in operations research, optimization, and artificial intelligence. I am particularly interested in the interplay between mathematical optimization and machine learning, and I am currently exploring related topics under the guidance of my advisors.
+My research interests lie in AI and Applied Mathematics. I am particularly interested in the interplay between mathematical optimization and machine learning, and I am currently exploring related topics under the guidance of my advisors.
 
 
 
